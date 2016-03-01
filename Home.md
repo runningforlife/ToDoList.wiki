@@ -4,3 +4,7 @@ Welcome to the ToDoList wiki!
    这里有详细使用各种 运动检测的Sensor的说明
 
 2. User应该可以选择关闭或者开启闹钟提醒
+
+3. Clock的提醒可以参考 http://developer.android.com/reference/android/app/AlarmManager.html
+   我们可以基于Alarm Service做一个 Clock的队列，这样确保 device 休眠或者APP被停止时依然可以及时的
+   通知用户某个事项
