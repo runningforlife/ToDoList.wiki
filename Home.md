@@ -11,3 +11,5 @@ Welcome to the ToDoList wiki!
    http://developer.android.com/reference/android/os/SystemClock.html
    我们可以基于Alarm Service做一个 Clock的队列，这样确保 device 休眠或者APP被停止时依然可以及时的
    通知用户某个事项
+
+4. 每个事项分为四个优先级：重要/紧急，重要/不紧急，不重要/紧急，不重要/不紧急；User可以记录下自己完成事项的心得
