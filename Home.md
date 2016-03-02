@@ -13,3 +13,8 @@ Welcome to the ToDoList wiki!
    通知用户某个事项
 
 4. 每个事项分为四个优先级：重要/紧急，重要/不紧急，不重要/紧急，不重要/不紧急；User可以记录下自己完成事项的心得
+
+
+# 参考资料
+1. www.gugeanzhuangqi.com
+2. www.google.com/design/spec/material-design/
