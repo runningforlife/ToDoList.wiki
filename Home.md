@@ -18,3 +18,4 @@ Welcome to the ToDoList wiki!
 # 参考资料
 1. www.gugeanzhuangqi.com
 2. www.google.com/design/spec/material-design/
+3. Git使用基础教程 http://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes
