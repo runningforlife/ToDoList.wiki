@@ -19,3 +19,4 @@ Welcome to the ToDoList wiki!
 1. www.gugeanzhuangqi.com
 2. www.google.com/design/spec/material-design/
 3. Git使用基础教程 http://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes
+4. Syncing a fork in Github: https://help.github.com/articles/syncing-a-fork/
