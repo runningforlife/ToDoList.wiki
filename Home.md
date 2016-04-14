@@ -7,12 +7,9 @@ Welcome to the ToDoList wiki!
 
 2. User应该可以选择关闭或者开启闹钟提醒
 
-3. Clock的提醒可以参考 http://developer.android.com/reference/android/app/AlarmManager.html；
-   http://developer.android.com/reference/android/os/SystemClock.html
-   我们可以基于Alarm Service做一个 Clock的队列，这样确保 device 休眠或者APP被停止时依然可以及时的
-   通知用户某个事项
+3. 每个事项分为四个优先级：重要/紧急，重要/不紧急，不重要/紧急，不重要/不紧急；User可以记录下自己完成事项的心得
 
-4. 每个事项分为四个优先级：重要/紧急，重要/不紧急，不重要/紧急，不重要/不紧急；User可以记录下自己完成事项的心得
+4. 在Drawer的TOP位置 向用戶展示一段 銘言，每啟動一次更新一次
 
 
 # 参考资料
