@@ -2,8 +2,9 @@ Welcome to the ToDoList wiki!
 
 这里例举一些初步的Idea
 
-1. 关于Shake力度，可以参考 http://developer.android.com/guide/topics/sensors/sensors_motion.html#sensors-motion-stepcounter
-   这里有详细使用各种 运动检测的Sensor的说明
+1. 关于Shake检测，可以参考 http://developer.android.com/guide/topics/sensors/sensors_motion.html#sensors-motion-stepcounter
+   这里有详细使用各种 运动检测的Sensor的说明;
+也可以参考 http://jasonmcreynolds.com/?p=388
 
 2. User应该可以选择关闭或者开启闹钟提醒
 
