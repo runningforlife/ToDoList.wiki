@@ -12,6 +12,8 @@ Welcome to the ToDoList wiki!
 
 4. 在Drawer的TOP位置 向用戶展示一段 銘言，每啟動一次更新一次
 
+5. setting 部分需要的功能:(1) 闹钟持续时间 (2) 闹钟铃声选择 (3) 关于
+
 
 # 参考资料
 1. www.gugeanzhuangqi.com
