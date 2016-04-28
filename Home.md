@@ -14,6 +14,11 @@ Welcome to the ToDoList wiki!
 
 5. setting 部分需要的功能:(1) 闹钟持续时间 (2) 闹钟铃声选择 (3) 关于
 
+6. 做一个 Schedule TimeLine,以时间线的形式展示用户在最近一个月里的Schedule
+
+7. 添加位置提醒功能（用户只需输入位置关键词，当附近有该关键词对应的信息时，提醒用户），比如
+附近有商场或者ATM时提醒用户做某件事情
+
 
 # 参考资料
 1. www.gugeanzhuangqi.com
